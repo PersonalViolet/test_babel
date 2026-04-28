@@ -1,0 +1,56 @@
+# Chinese (Simplified, China) translations for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-04-28 19:59+0800\n"
+"PO-Revision-Date: 2026-04-28 19:40+0800\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: zh_Hans_CN\n"
+"Language-Team: zh_Hans_CN <LL@li.org>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: src/main.py:12
+msgid "Welcome to the game, Human"
+msgstr "欢迎来到游戏，人类"
+
+#: src/main.py:13
+#, fuzzy
+msgid "Hello Human! What is your name?"
+msgstr "你好人类！你叫什么？"
+
+#: src/main.py:17
+#, python-format
+msgid "Well, %s, I am thinking of a number between 1 and 20."
+msgstr "%s，我正在想一个1到20之间的数字。"
+
+#: src/main.py:20
+msgid "Take a guess."
+msgstr "请猜一个数字。"
+
+#: src/main.py:27
+msgid "Your guess is too low."
+msgstr "猜小了"
+
+#: src/main.py:30
+msgid "Your guess is too high."
+msgstr "猜大了"
+
+#: src/main.py:37
+#, python-format
+msgid "Good job, %s! You guessed my number in %s guesses!"
+msgstr "%s，你猜对了，你猜了%s次！"
+
+#: src/main.py:41
+#, python-format
+msgid "Nope. The number I was thinking of was %s."
+msgstr "猜错了，数字是%s。"
+
